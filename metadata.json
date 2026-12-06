@@ -1,0 +1,6 @@
+{
+  "name": "THE HOOD",
+  "description": "Boutique e-commerce streetwear minimaliste et audio haut de gamme — Vêtements, Casques et Audiophones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
